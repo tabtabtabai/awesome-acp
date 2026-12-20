@@ -144,6 +144,7 @@ Standalone apps and web UIs for talking to ACP agents.
 - [AnEntrypoint/agentgui](https://github.com/AnEntrypoint/agentgui) — Multi-agent GUI for AI coding assistants.
 - [belay-codes/belay](https://github.com/belay-codes/belay) — Desktop client managing connections to AI coding harnesses.
 - [Leask/Tabminal](https://github.com/Leask/Tabminal) — Cloud-native terminal and ACP agent workspace.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Terminal & TUI Clients
 
