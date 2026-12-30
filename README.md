@@ -112,6 +112,7 @@ Native editor integrations and plugins that act as ACP **clients**.
   - [formulahendry/vscode-acp](https://github.com/formulahendry/vscode-acp) — Connect to any ACP agent from VS Code.
   - [omercnet/vscode-acp](https://github.com/omercnet/vscode-acp) — Alternative VS Code ACP client.
   - [gayanper/vscode-acp-provider](https://github.com/gayanper/vscode-acp-provider) — ACP provider for VS Code.
+  - [boymep/agy-code](https://github.com/boymep/agy-code) — Multi-tab VS Code ACP client for Google Antigravity CLI (`agy`) with session sidebar, native diffs, 5h/7d quota monitor, and built-in slash command panels.
 - **Obsidian**
   - [RAIT-09/obsidian-agent-client](https://github.com/RAIT-09/obsidian-agent-client) — Bring AI agents into Obsidian via ACP.
   - [WhiskeyJack96/obsidian-agent](https://github.com/WhiskeyJack96/obsidian-agent) — Obsidian plugin with an ACP client implementation.
